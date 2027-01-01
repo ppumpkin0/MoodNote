@@ -1,6 +1,6 @@
 //
 //  EntryView.swift
-//  Davis_Aniyah_A4
+//  MoodNotes
 //
 //  Created by Aniyah on 11/15/26.
 //
