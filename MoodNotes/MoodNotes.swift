@@ -8,10 +8,13 @@
 import SwiftUI
 
 @main
-struct Davis_Aniyah_A4App: App {
+struct MoodNotes: App {
+    @State private var viewModel = JournalViewModel()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
+                .environment(viewModel)
         }
     }
 }
